@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow direct access to PHP includes (already blocked by .htaccess, but listed here for clarity)
+Disallow: /lang/
+Disallow: /includes/
+Disallow: /sections/
+
+Sitemap: https://holidaytoursinturkey-tanitim.com/sitemap.xml
