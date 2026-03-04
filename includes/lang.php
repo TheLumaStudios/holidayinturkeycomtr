@@ -37,6 +37,12 @@ function detect_language(): string {
 $lang = detect_language();
 $translations = require __DIR__ . '/../lang/' . $lang . '.php';
 
+// Merge DB overrides into translations
+$dbOverrides = get_translations_overrides($lang);
+if (!empty($dbOverrides)) {
+    apply_overrides($translations, $dbOverrides);
+}
+
 /**
  * Translate a dot-notation key and return an XSS-safe string.
  * Example: t('hero.headline') -> "Türkiye'nin Büyüsünü Keşfedin"

@@ -27,10 +27,4 @@
         </div>
     </div>
 
-    <!-- Scroll hint -->
-    <div class="hero__scroll-hint" aria-hidden="true">
-        <span class="hero__scroll-text"><?= t('hero.scroll_hint') ?></span>
-        <div class="hero__scroll-arrow"></div>
-    </div>
-
 </section>

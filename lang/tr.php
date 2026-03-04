@@ -109,7 +109,7 @@ return [
         'section_title'    => 'Hayalinizdeki Türkiye Tatili Sizi Bekliyor',
         'tagline'          => 'Türkiye\'nin güzelliklerini birlikte keşfedelim.',
         'cta_button'       => 'Web Sitemizi Ziyaret Edin',
-        'cta_url'          => 'https://holidaytoursinturkey.com/',
+        'cta_url'          => 'https://holidaytoursinturkey.com/contact',
         'phone_label'      => 'Telefon',
         'email_label'      => 'E-posta',
     ],

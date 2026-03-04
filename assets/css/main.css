@@ -3,20 +3,20 @@
 /* ===== DESIGN TOKENS ===== */
 :root {
     /* Brand Colors */
-    --color-primary:        #1A9E9E;
-    --color-primary-dark:   #127A7A;
-    --color-primary-light:  #E3F5F5;
-    --color-accent:         #D4A84B;
-    --color-dark:           #0D1B2A;
-    --color-dark-2:         #1E2F3E;
-    --color-dark-muted:     #3D4F5E;
-    --color-mid:            #7A8FA0;
-    --color-border:         #E4ECF2;
-    --color-bg:             #FFFFFF;
-    --color-bg-alt:         #F6FAFB;
+    --color-primary:        #7c3aed;
+    --color-primary-dark:   #5b21b6;
+    --color-primary-light:  #ede9fe;
+    --color-accent:         #fbc93d;
+    --color-dark:           #1c1c1a;
+    --color-dark-2:         #3e3e3a;
+    --color-dark-muted:     #62605b;
+    --color-mid:            #a1a09a;
+    --color-border:         #e3e3e0;
+    --color-bg:             #fdfdfc;
+    --color-bg-alt:         #ededec;
 
     /* Typography */
-    --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
     /* Type scale */
     --text-xs:   0.75rem;     /* 12px */
@@ -59,11 +59,11 @@
     --radius-2xl: 1.75rem;
 
     /* Shadows */
-    --shadow-xs: 0 1px 2px rgba(13, 27, 42, 0.05);
-    --shadow-sm: 0 2px 8px rgba(13, 27, 42, 0.07);
-    --shadow-md: 0 4px 20px rgba(13, 27, 42, 0.09);
-    --shadow-lg: 0 8px 32px rgba(13, 27, 42, 0.12);
-    --shadow-xl: 0 20px 60px rgba(13, 27, 42, 0.15);
+    --shadow-xs: 0 1px 2px rgba(28, 28, 26, 0.05);
+    --shadow-sm: 0 2px 8px rgba(28, 28, 26, 0.07);
+    --shadow-md: 0 4px 20px rgba(28, 28, 26, 0.09);
+    --shadow-lg: 0 8px 32px rgba(28, 28, 26, 0.12);
+    --shadow-xl: 0 20px 60px rgba(28, 28, 26, 0.15);
 
     /* Transitions */
     --transition-fast:   150ms ease;

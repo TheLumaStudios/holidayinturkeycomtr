@@ -109,7 +109,7 @@ return [
         'section_title'    => 'Your Dream Turkey Holiday Awaits',
         'tagline'          => 'Let\'s discover Turkey\'s wonders together.',
         'cta_button'       => 'Visit Our Website',
-        'cta_url'          => 'https://holidaytoursinturkey.com/',
+        'cta_url'          => 'https://holidaytoursinturkey.com/contact',
         'phone_label'      => 'Phone',
         'email_label'      => 'Email',
     ],
